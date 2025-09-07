@@ -1,30 +1,92 @@
-[![Watch tutorial here](https://img.youtube.com/vi/sUKptmUVIBM/0.jpg)](https://youtu.be/sUKptmUVIBM)
 
-# [Watch video here](https://youtu.be/sUKptmUVIBM)
 
-## What you will learn
 
-- Latest Next.js 13 features
-- Next.js App Router
-- Next.js Server Actions
-- Client & Server Components
-- TypeScript (Beginner & Intermediate)
-- Tailwind CSS
-- Context API
-- Advanced Animations with Framer Motion
-- React.Email & Resend
-- Custom React hooks
-- Fresh, modern UI design
-- Light & Dark mode
-- Responsive website
+# 🚀 Portfolio Website
 
-## Important
+A modern **Next.js 13** portfolio website with TailwindCSS, animations, and email functionality powered by **Resend**.  
+This project is written in **TypeScript** and fully responsive across devices.
 
-If you want to be a professional developer, you have to know the fundamentals like JavaScript and CSS really well. I highly recommend you go through my [Professional JavaScript](https://bytegrad.com/courses/professional-javascript) and [Professional CSS](https://bytegrad.com/courses/professional-css) courses.
+---
 
-I'm close to releasing a complete React & Next.js course. Get on the email list to receive early-bird pricing: [link](https://email.bytegrad.com/).
+## ✨ Features
+- Built with **Next.js 13** and **React 18**
+- **TailwindCSS** for fast and responsive styling
+- **Framer Motion** for smooth animations
+- Contact form with **Resend** email service
+- Toast notifications using **react-hot-toast**
+- Icons via **react-icons**
+- Timeline UI with **react-vertical-timeline-component**
+- Intersection Observer for scroll animations
+- TypeScript for type safety
 
-## Setup
+---
 
-1. Add RESEND_API_KEY environment variable in .env.local
-2. In the send-email.ts action file, change the "to" email to your own email
+## 📦 Tech Stack
+- **Frontend:** React, Next.js, TypeScript
+- **Styling:** TailwindCSS, Framer Motion
+- **Forms & Email:** Resend, @react-email/components
+- **Linting:** ESLint, Next.js config
+- **Other Tools:** clsx, react-hot-toast, react-icons
+
+---
+
+## 🔧 Getting Started
+
+### 1. Clone the repository
+```bash
+git clone https://github.com/iamdpunkr1/portfolio-website.git
+cd portfolio-website
+````
+
+### 2. Install dependencies
+
+```bash
+npm install
+```
+
+### 3. Create environment variables
+
+Create a `.env.local` file in the root directory and add:
+
+```env
+RESEND_API_KEY=your_resend_api_key_here
+```
+
+### 4. Run the development server
+
+```bash
+npm run dev
+```
+
+Your app will be running on:
+👉 [http://localhost:3000](http://localhost:3000)
+
+---
+
+## 🚀 Deployment
+
+You can easily deploy this project on **Vercel**:
+
+1. Push your code to GitHub.
+2. Import the repo into [Vercel](https://vercel.com).
+3. Add the environment variable `RESEND_API_KEY` in Vercel dashboard.
+4. Deploy 🚀
+
+---
+
+## 📜 Scripts
+
+* `npm run dev` – Start the development server
+* `npm run build` – Build the production app
+* `npm run start` – Start the production server
+* `npm run lint` – Run ESLint
+
+---
+
+## 📬 Contact
+
+If you want to get in touch, feel free to reach out via the **Contact Form** on the website.
+Alternatively, you can email me at: **[iamdpunkr@gmail.com](mailto:iamdpunkr@gmail.com)**
+
+---
+
